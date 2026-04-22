@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Girivar Bhawan (H-7) | NIT Kurukshetra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Girivar Bhawan H-7</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#fees">Fee Details</a></li>
+            <li><a href="#leave">Leave Application</a></li>
+            <li><a href="#location">Map</a></li>
+        </ul>
+        <button class="login-btn" onclick="openLogin()">Student Login</button>
+    </nav>
+
+    <header class="hero" id="home">
+        <h1>Welcome to Girivar Bhawan</h1>
+        <p>Hostel 7, National Institute of Technology, Kurukshetra. A place where academic excellence meets a home away from home.</p>
+    </header>
+
+    <section id="fees">
+        <h2 class="section-title">Hostel Fee Structure (Per Semester)</h2>
+        <div class="fees-container">
+            <p><strong>Note:</strong> Fees are subject to change as per the official NIT Kurukshetra administrative guidelines.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sr. No.</th>
+                        <th>Particulars</th>
+                        <th>Amount (INR)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Room Rent (Single/Double Seater)</td>
+                        <td>₹ 4,500</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Mess Advance</td>
+                        <td>₹ 18,000</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Electricity & Water Charges</td>
+                        <td>₹ 3,000</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Hostel Maintenance Fund</td>
+                        <td>₹ 2,000</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Total</strong></td>
+                        <td><strong>Payable to Hostel Account</strong></td>
+                        <td><strong>₹ 27,500</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="leave">
+        <h2 class="section-title">Leave Application Request</h2>
+        <div class="leave-form-container">
+            <form id="leaveForm" onsubmit="submitLeave(event)">
+                <div class="form-group">
+                    <label for="studentName">Full Name</label>
+                    <input type="text" id="studentName" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="rollNo">Roll Number</label>
+                    <input type="number" id="rollNo" placeholder="e.g., 12015099" required>
+                </div>
+                <div class="form-group date-group">
+                    <div class="date-input">
+                        <label for="outDate">Departure Date</label>
+                        <input type="date" id="outDate" required>
+                    </div>
+                    <div class="date-input">
+                        <label for="inDate">Arrival Date</label>
+                        <input type="date" id="inDate" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="reason">Reason for Leave</label>
+                    <textarea id="reason" rows="4" placeholder="Briefly explain your reason..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Submit Request to Warden</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="location">
+        <h2 class="section-title">Locate Girivar Bhawan (H-7)</h2>
+        <div class="map-container">
+            <iframe 
+                src="https://googleusercontent.com/maps.google.com/0" 
+                width="100%" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <div class="modal-overlay" id="loginModal">
+        <div class="login-box">
+            <span class="close-btn" onclick="closeLogin()">×</span>
+            <h2>Student Portal</h2>
+            <form onsubmit="handleLogin(event)">
+                <div class="form-group">
+                    <label for="loginRoll">Roll Number</label>
+                    <input type="number" id="loginRoll" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPass">Password</label>
+                    <input type="password" id="loginPass" required>
+                </div>
+                <button type="submit" class="submit-btn">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Girivar Bhawan (Hostel 7), NIT Kurukshetra. All Rights Reserved.</p>
+        <p class="footer-subtext">Chief Warden Office | Thanesar, Kurukshetra, Haryana 136119</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
